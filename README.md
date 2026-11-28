@@ -31,10 +31,8 @@ Customization is simple and straightforward:
 - OG images for blogs and projects are stored in `public/og/`.
 - Theming follows **shadcn's** color palette and can be easily tweaked.
 
-## Contribute & Support
-Love the project? Give it a ⭐ on GitHub! Contributions are always welcome—whether it's fixing a bug, adding a new feature, or even correcting a small typo.
-
-[👉 Check out the repo](https://github.com/Louai-Zokerburg/louai) and make your first pull request!
+## Source
+The source code for this portfolio lives at [github.com/saspal02/portfolio](https://github.com/saspal02/portfolio).
 
 ---
 
