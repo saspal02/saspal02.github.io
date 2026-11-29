@@ -1,6 +1,6 @@
 ---
 import { Picture } from "astro:assets";
-import ImgAvatar from "@/assets/louai-avatar.jpg";
+import ImgAvatar from "@/assets/saswat-avatar.jpg";
 import { PROFILE_INFO } from "@/lib/constants/profile";
 
 interface Props {
@@ -20,7 +20,7 @@ const formats = ["avif", "webp"];
 ---
 
 <Picture
-  class:list={[className]}
+  class:list={[className, "object-cover"]}
   src={ImgAvatar}
   widths={[size, size * 2]}
   sizes={`(max-width: ${size}px) 100vw, ${size}px`}
