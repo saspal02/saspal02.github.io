@@ -34,6 +34,9 @@ Customization is simple and straightforward:
 ## Source
 The source code for this portfolio lives at [github.com/saspal02/portfolio](https://github.com/saspal02/portfolio).
 
+## Acknowledgments
+This portfolio is based on the original template by [Louai.b](https://github.com/Louai-Zokerburg/louai).
+
 ---
 
 Built with ❤️ using **Astro**.
