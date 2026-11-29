@@ -4,10 +4,11 @@ import Box from "@/components/box/index.astro";
 import BoxContent from "@/components/box/content.astro";
 
 import { PROFILE_INFO } from "@/lib/constants/profile";
-import { Mail } from "lucide-react";
+import { FileText, Mail } from "lucide-react";
 
 import VerifiedIcon from "@/components/ui/icons/verified.astro";
 import GithubIcon from "@/components/ui/icons/github.astro";
+import LinkedinIcon from "@/components/ui/icons/linkedin.astro";
 ---
 
 <div class="screen-line-after relative flex items-center p-4 md:border-x">
@@ -69,12 +70,39 @@ import GithubIcon from "@/components/ui/icons/github.astro";
     </span>
 
     <span class="flex items-center justify-start gap-2">
+      <FileText className="size-4" />
+      Take a look at my
+      <a
+        href="https://drive.google.com/file/d/1oE-2U6mpK9p28GS8yn2gfd9Rue8DeeC9/view?usp=sharing"
+        class="underline underline-offset-4"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Resume
+      </a>
+    </span>
+
+    <span class="flex items-center justify-start gap-2">
+      <LinkedinIcon className="size-4" />
+      Let's connect on
+      <a
+        href="https://www.linkedin.com/in/saswat-pal"
+        class="underline underline-offset-4"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+    </span>
+
+    <span class="flex items-center justify-start gap-2">
       <GithubIcon className="size-4" />
       Check out my repos on
       <a
         href="https://github.com/saspal02"
         class="underline underline-offset-4"
         target="_blank"
+        rel="noopener noreferrer"
       >
         GitHub
       </a>

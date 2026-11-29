@@ -1,146 +1,140 @@
 import {
-  BunJs,
+  CSS3,
   Docker,
-  Figma,
-  Framer,
   Git,
-  MongoDB,
-  NextJs,
-  NodeJs,
-  Python,
+  GoogleCloud,
+  Grafana,
+  HTML5,
+  Java,
+  Kafka,
+  Kubernetes,
+  MySQL,
+  PostgreSQL,
   React,
-  ReactQuery,
   Redis,
-  Redux,
-  ShadcnUI,
-  TailwindCSS,
+  Spring,
   TypeScript,
-  Appwrite,
-  Astro
 } from "developer-icons";
 
-import HonoIcon from '@/components/ui/icons/hono.astro'
-import FastapiIcon from '@/components/ui/icons/fastapi.astro'
-
-
 export const TECH_STACK = [
-  // Programming Languages
+  // Languages
+  {
+    title: "Java",
+    href: "https://www.java.com/",
+    icon: Java,
+  },
   {
     title: "TypeScript",
     href: "https://www.typescriptlang.org/",
     icon: TypeScript,
   },
   {
-    title: "Python",
-    href: "https://www.python.org/",
-    icon: Python,
+    title: "HTML5",
+    href: "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    icon: HTML5,
+  },
+  {
+    title: "CSS3",
+    href: "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    icon: CSS3,
   },
 
-  // Frontend Technologies
+  // Frameworks & Libraries
+  {
+    title: "Spring Boot",
+    href: "https://spring.io/projects/spring-boot",
+    icon: Spring,
+  },
+  {
+    title: "Spring MVC",
+    href: "https://spring.io/projects/spring-framework",
+    icon: Spring,
+  },
+  {
+    title: "Spring AI",
+    href: "https://spring.io/projects/spring-ai",
+    icon: Spring,
+  },
   {
     title: "React",
     href: "https://react.dev/",
     icon: React,
   },
-  {
-    title: "Next.js",
-    href: "https://nextjs.org/",
-    icon: NextJs,
-  },
-  {
-    title: "Astro.js",
-    href: "https://astro.build/",
-    icon: Astro,
-  },
-  {
-    title: "Tailwind CSS",
-    href: "https://tailwindcss.com/",
-    icon: TailwindCSS,
-  },
-  {
-    title: "Redux",
-    href: "https://redux.js.org/",
-    icon: Redux,
-  },
-  {
-    title: "Zustand",
-    href: "https://zustand-demo.pmnd.rs/",
-  },
-  {
-    title: "React Query",
-    href: "https://tanstack.com/query/latest",
-    icon: ReactQuery,
-  },
-  {
-    title: "shadcn/ui",
-    href: "https://ui.shadcn.com/",
-    icon: ShadcnUI,
-  },
-  {
-    title: "Motion",
-    href: "https://motion.dev/",
-    icon: Framer,
-  },
-
-
-  // Backend Technologies
-  {
-    title: "Node.js",
-    href: "https://nodejs.org/",
-    icon: NodeJs,
-  },
-  {
-    title: "Bun",
-    href: "https://bun.sh/",
-    icon: BunJs,
-  },
-  {
-    title: "FastAPI",
-    href: "https://fastapi.tiangolo.com/",
-    icon: FastapiIcon
-  },
-  {
-    title: "Honojs",
-    href: "https://hono.dev/",
-    icon: HonoIcon
-  },
-  {
-    title: "Appwrite",
-    href: "https://appwrite.io",
-    icon: Appwrite
-  },
 
   // Databases & Caching
   {
-    title: "MongoDB",
-    href: "https://www.mongodb.com/",
-    icon: MongoDB,
+    title: "PostgreSQL",
+    href: "https://www.postgresql.org/",
+    icon: PostgreSQL,
+  },
+  {
+    title: "MySQL",
+    href: "https://www.mysql.com/",
+    icon: MySQL,
   },
   {
     title: "Redis",
     href: "https://redis.io/",
     icon: Redis,
   },
+  {
+    title: "Hibernate ORM",
+    href: "https://hibernate.org/orm/",
+  },
+  {
+    title: "JPA",
+    href: "https://jakarta.ee/specifications/persistence/",
+  },
 
-  // DevOps & Development Tools
+  // Messaging
+  {
+    title: "Apache Kafka",
+    href: "https://kafka.apache.org/",
+    icon: Kafka,
+  },
+
+  // Cloud, DevOps & Observability
   {
     title: "Docker",
     href: "https://www.docker.com/",
     icon: Docker,
   },
   {
+    title: "Kubernetes",
+    href: "https://kubernetes.io/",
+    icon: Kubernetes,
+  },
+  {
+    title: "Google Cloud",
+    href: "https://cloud.google.com/",
+    icon: GoogleCloud,
+  },
+  {
+    title: "Prometheus",
+    href: "https://prometheus.io/",
+  },
+  {
+    title: "Grafana",
+    href: "https://grafana.com/",
+    icon: Grafana,
+  },
+  {
+    title: "Zipkin",
+    href: "https://zipkin.io/",
+  },
+
+  // Tools
+  {
     title: "Git",
     href: "https://git-scm.com/",
     icon: Git,
   },
-
-
-
-  // Miscellaneous
   {
-    title: "Figma",
-    href: "https://www.figma.com/",
-    icon: Figma,
+    title: "Maven",
+    href: "https://maven.apache.org/",
+  },
+  {
+    title: "IntelliJ IDEA",
+    href: "https://www.jetbrains.com/idea/",
   },
 ];
-

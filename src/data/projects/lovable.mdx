@@ -1,0 +1,45 @@
+---
+name: Lovable | Distributed AI Vibe Coding Platform
+type: core
+sourceCode: https://github.com/saspal02/Lovable
+technologies:
+  - Java
+  - Spring Boot
+  - Spring AI
+  - React
+  - Kubernetes
+  - Fabric8
+  - MinIO
+  - NFS
+  - SSE
+  - Docker
+
+description: A distributed AI SaaS platform that turns natural-language prompts into full React applications, with real-time streaming and instant live previews.
+---
+
+# Lovable
+
+## Overview
+
+Lovable is a distributed AI-powered SaaS platform where users describe an application in natural language and receive a complete React project in return. The backend is built with **Spring Boot** and **Spring AI**, with a streaming pipeline designed for high concurrency and fast previews.
+
+## Highlights
+
+- Built the platform with **Spring Boot + Spring AI**, generating full React applications from prompts such as "Build a snake game in React".
+- Implemented **SSE-based real-time streaming** supporting **10K+ concurrent sessions** with **sub-200ms token latency**.
+- Integrated **MinIO object storage** and **NFS shared volumes** for reliable code persistence across build workers.
+- Deployed auto-updating build pods with **Kubernetes, Fabric8, and Ingress**, enabling live previews with **under 2s cold-start** times.
+- Designed for production load with **99.9% stream reliability**, Kubernetes autoscaling, and capacity for **50K+ codegen requests per day**.
+- Added **token quota tracking, RBAC, and subscription plans** to make the platform multi-tenant and SaaS-ready.
+
+## Architecture
+
+- **API and orchestration:** Spring Boot, Spring AI
+- **Streaming:** Server-Sent Events (SSE)
+- **Storage:** MinIO, NFS shared volumes
+- **Build and preview:** Kubernetes, Fabric8, Ingress
+- **Generated output:** React applications
+
+## Links
+
+- [Source code](https://github.com/saspal02/Lovable)

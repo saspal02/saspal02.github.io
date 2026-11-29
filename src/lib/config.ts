@@ -2,7 +2,7 @@ export const SITE = {
   pageType: 'website',
   author: "Saswat Pal",
   profile: "https://saspal02.github.io/portfolio",
-  desc: "My digital space, projects, insights, and thoughts on software engineering.",
+  desc: "Java backend developer building scalable systems, distributed services, and cloud-native applications.",
   title: "Saswat Pal",
   ogImage: '/og-image.jpg',
   postPerPage: 6,
