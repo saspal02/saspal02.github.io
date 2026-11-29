@@ -1,5 +1,6 @@
 import LinkedinIcon from '@/components/ui/icons/linkedin.astro'
 import GithubIcon from '@/components/ui/icons/github.astro'
+import XIcon from '@/components/ui/icons/x.astro'
 
 export const NAV_LINKS = [
   {
@@ -26,5 +27,10 @@ export const SOCIAL_LINKS = [
     name: 'Linkedin',
     icon: LinkedinIcon,
     url: "https://www.linkedin.com/in/saswat-pal",
+  },
+  {
+    name: 'X',
+    icon: XIcon,
+    url: "https://x.com/saspal02",
   },
 ];
