@@ -1,48 +1,68 @@
 ---
-name: Paygrid | Distributed Payment Gateway
+name: 💳 Paygrid
 type: core
 sourceCode: https://github.com/saspal02/Paygrid
 technologies:
   - Java
   - Spring Boot
+  - Spring Cloud
   - PostgreSQL
   - Apache Kafka
   - Redis
   - Kubernetes
-  - Spring Batch
   - Resilience4J
   - Prometheus
   - Grafana
   - Zipkin
 
-description: A production-grade distributed payment gateway supporting cards, UPI, net banking, and wallets, built with Spring Boot, Kafka, and Kubernetes.
+description: A distributed payment gateway built with Spring Boot microservices, Kubernetes, secure payment processing, and end-to-end observability.
 ---
 
-# Paygrid
+# 💳 Paygrid - distributed payment gateway
 
-## Overview
+## Project Manifesto
 
-Paygrid is a distributed payment gateway modelled on Razorpay. It supports **cards, UPI, net banking, and wallets** through a pluggable adapter layer and is designed for high throughput, idempotency, and reliable event delivery.
+### Introduction
 
-## Highlights
+PayGrid is a Razorpay-style payment gateway built with Spring Cloud microservices. Merchants sign up, log in, create scoped API keys, and accept payments through a single gateway API with idempotency, rate limiting, and PCI-safe card tokenization built in.
 
-- Built a **pluggable payment adapter layer** using the Strategy pattern, processing **10,000 TPS** validated with JMeter on Kubernetes.
-- Engineered a **PCI-compliant card vault** with **AES-256 envelope encryption** and Spring Security Crypto, keeping raw PANs in memory for **under 50ms**.
-- Implemented the **SAGA pattern with a Transactional Outbox** to guarantee zero message loss across PostgreSQL and Kafka.
-- Added **Resilience4J circuit breakers** with a chaos layer for failure simulation, plus **Redis SETNX idempotency** to prevent double charges under retries.
-- Built a webhook delivery engine with **HMAC-SHA256 signing**, **7-attempt exponential backoff**, and **DLQ replay**.
-- Added a **Spring Batch nightly settlement engine** for per-merchant reconciliation.
-- Deployed with **Kubernetes HPA autoscaling** on the adapter tier and full observability through **Prometheus, Grafana, and Zipkin**.
+The payment flow is correct, idempotent, and distributed — order → payment → async bank resolution → settlement → webhook delivery — using the same consistency patterns (transactional outbox, distributed locking, idempotency keys) that production fintech systems depend on.
 
-## Architecture
+PayGrid is actually deployed on Kubernetes: six services and three stateful data stores, all defined as real Deployment, StatefulSet, Service, ConfigMap, and Secret manifests that have been applied, restarted, scaled, and debugged against a live cluster. Moving to a hosted cloud changes which managed services back the stateful components — not whether the platform is deployed.
 
-- **Services:** Spring Boot microservices
-- **Data:** PostgreSQL, Redis
-- **Messaging:** Apache Kafka with Transactional Outbox
-- **Resilience:** Resilience4J, idempotency keys, DLQ replay
-- **Deployment:** Kubernetes with HPA
+An observability stack is fully wired in: Prometheus scrapes every service, a custom Grafana dashboard tracks per-service CPU and memory, and Zipkin traces requests end to end.
+
+---
+
+## Key Features
+
+- **Payment Methods** – Cards, UPI, net banking & wallets via adapters.
+- **API Keys & Onboarding** – Sign up, create scoped keys, accept via one API.
+- **Webhook Delivery** – HMAC-signed webhooks, retries, backoff & DLQ replay.
+- **Nightly Settlement** – Spring Batch engine for merchant reconciliation.
+- **PCI-Compliant Card Vault** – AES-256 vault; raw PANs in memory < 50ms.
+- **Idempotency & Reliability** – SETNX + SAGA outbox stop double charges and loss.
+- **Resilience** – Resilience4J breakers with a live chaos layer.
+- **Performance & Observability** – 10K TPS, HPA, Prometheus/Grafana/Zipkin.
+
+---
+
+## 🛠 Tech Stack
+
+- **Backend:** Java, Spring Boot
+- **Microservices:** Spring Cloud Gateway, Spring Cloud Config, Netflix Eureka
+- **Spring Security:** JWT, BCrypt
+- **Object Mapping:** MapStruct
+- **Distributed Scheduling:** ShedLock
+- **Fault Tolerance:** Resilience4J
+- **Database & Caching:** PostgreSQL, Redis
+- **Messaging:** Apache Kafka (KRaft)
+- **Containerization & Deployment:** Docker, Jib, Kubernetes (Kind + Kustomize)
+- **CI/CD:** Github actions
 - **Observability:** Prometheus, Grafana, Zipkin
 
-## Links
+---
 
-- [Source code](https://github.com/saspal02/Paygrid)
+## 🔗 Links
+
+- [GitHub Repository](https://github.com/saspal02/Paygrid)

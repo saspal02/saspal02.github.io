@@ -1,5 +1,5 @@
 ---
-name: Lovable | Distributed AI Vibe Coding Platform
+name: 🤖 Lovable
 type: core
 sourceCode: https://github.com/saspal02/Lovable
 technologies:
@@ -8,38 +8,54 @@ technologies:
   - Spring AI
   - React
   - Kubernetes
-  - Fabric8
+  - Apache Kafka
   - MinIO
-  - NFS
-  - SSE
   - Docker
 
-description: A distributed AI SaaS platform that turns natural-language prompts into full React applications, with real-time streaming and instant live previews.
+description: Lovable clone - AI powered vibe coding platform that generates, deploys, and previews working web applications in real time.
 ---
 
-# Lovable
+# 🤖 Lovable clone - distributed AI powered vibe coding platform
 
-## Overview
+## Project Manifesto
 
-Lovable is a distributed AI-powered SaaS platform where users describe an application in natural language and receive a complete React project in return. The backend is built with **Spring Boot** and **Spring AI**, with a streaming pipeline designed for high concurrency and fast previews.
+### Introduction
 
-## Highlights
+Lovable is a full-stack AI-powered application generation platform built as a distributed microservices system. Users describe applications in natural language through an interactive chat interface, and the platform's AI engine generates complete web applications — including HTML, CSS, and JavaScript — that are immediately deployable as live previews on Kubernetes.
 
-- Built the platform with **Spring Boot + Spring AI**, generating full React applications from prompts such as "Build a snake game in React".
-- Implemented **SSE-based real-time streaming** supporting **10K+ concurrent sessions** with **sub-200ms token latency**.
-- Integrated **MinIO object storage** and **NFS shared volumes** for reliable code persistence across build workers.
-- Deployed auto-updating build pods with **Kubernetes, Fabric8, and Ingress**, enabling live previews with **under 2s cold-start** times.
-- Designed for production load with **99.9% stream reliability**, Kubernetes autoscaling, and capacity for **50K+ codegen requests per day**.
-- Added **token quota tracking, RBAC, and subscription plans** to make the platform multi-tenant and SaaS-ready.
+The platform supports multi-user collaboration, subscription-based billing via Stripe, token usage tracking, and event-driven file storage. It is designed from the ground up for cloud-native deployment with Kubernetes, service discovery, and CI/CD via GitHub Actions that automatically build and push Docker images to Docker Hub.
 
-## Architecture
+---
 
-- **API and orchestration:** Spring Boot, Spring AI
-- **Streaming:** Server-Sent Events (SSE)
-- **Storage:** MinIO, NFS shared volumes
-- **Build and preview:** Kubernetes, Fabric8, Ingress
-- **Generated output:** React applications
+## Key Features
 
-## Links
+- **Natural-Language App Generation** – React apps from prompts via Spring AI.
+- **Instant Live Previews** – Kubernetes build pods, live previews in < 2s.
+- **Multi-User Collaboration** – Shared workspaces for team projects.
+- **Subscription Plans** – Stripe billing with token quota tracking.
+- **Real-Time Streaming** – SSE for 10K+ sessions at sub-200ms latency.
+- **Reliable Storage** – MinIO + NFS volumes for code persistence.
+- **Production-Grade Scale** – 99.9% uptime, autoscaling, 50K requests/day.
+- **SaaS-Ready Security** – Token quotas, RBAC & multi-tenant plans.
 
-- [Source code](https://github.com/saspal02/Lovable)
+---
+
+## 🛠 Tech Stack
+
+- **Backend:** Java, Spring Boot
+- **Microservices:** Spring Cloud Gateway, Spring Cloud Config, Eureka
+- **AI Framework:** Spring AI
+- **Security:** Spring Security
+- **Kubernetes Client:** Fabric8 Kubernetes Client
+- **Payment SDK:** Stripe Java SDK
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS, Radix UI, CodeMirror, React Router, TanStack Query
+- **Database & Caching:** PostgreSQL, MinIO, Redis
+- **Messaging & Storage:** Apache Kafka, NFS shared volumes
+- **Containerization & Deployment:** Docker, Jib, Kubernetes, NGINX Ingress
+- **CI/CD:** GitHub Actions
+
+---
+
+## 🔗 Links
+
+- [GitHub Repository](https://github.com/saspal02/Lovable)
