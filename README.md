@@ -32,7 +32,7 @@ Customization is simple and straightforward:
 - Theming follows **shadcn's** color palette and can be easily tweaked.
 
 ## Source
-The source code for this portfolio lives at [github.com/saspal02/portfolio](https://github.com/saspal02/portfolio).
+The source code for this portfolio lives at [github.com/saspal02/saspal02.github.io](https://github.com/saspal02/saspal02.github.io).
 
 ## Acknowledgments
 This portfolio is based on the original template by [Louai.b](https://github.com/Louai-Zokerburg/louai).

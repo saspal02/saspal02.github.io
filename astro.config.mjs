@@ -6,10 +6,12 @@ import react from "@astrojs/react";
 
 import mdx from "@astrojs/mdx";
 
+import sitemap from "@astrojs/sitemap";
+
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://saspal02.github.io/portfolio',
-  integrations: [react(), mdx()],
+  site: "https://saspal02.github.io",
+  integrations: [react(), mdx(), sitemap()],
   vite: {
     plugins: [tailwindcss()],
   },
