@@ -15,6 +15,12 @@ import {
   Spring,
   TypeScript,
 } from "developer-icons";
+import MavenIcon from "@/components/ui/icons/maven.astro";
+import IntellijIcon from "@/components/ui/icons/intellij.astro";
+import ZipkinIcon from "@/components/ui/icons/zipkin.astro";
+import PrometheusIcon from "@/components/ui/icons/prometheus.astro";
+import HibernateIcon from "@/components/ui/icons/hibernate.astro";
+import JpaIcon from "@/components/ui/icons/jpa.astro";
 
 export const TECH_STACK = [
   // Languages
@@ -80,10 +86,12 @@ export const TECH_STACK = [
   {
     title: "Hibernate ORM",
     href: "https://hibernate.org/orm/",
+    icon: HibernateIcon,
   },
   {
     title: "JPA",
     href: "https://jakarta.ee/specifications/persistence/",
+    icon: JpaIcon,
   },
 
   // Messaging
@@ -112,6 +120,7 @@ export const TECH_STACK = [
   {
     title: "Prometheus",
     href: "https://prometheus.io/",
+    icon: PrometheusIcon,
   },
   {
     title: "Grafana",
@@ -121,6 +130,7 @@ export const TECH_STACK = [
   {
     title: "Zipkin",
     href: "https://zipkin.io/",
+    icon: ZipkinIcon,
   },
 
   // Tools
@@ -132,9 +142,11 @@ export const TECH_STACK = [
   {
     title: "Maven",
     href: "https://maven.apache.org/",
+    icon: MavenIcon,
   },
   {
     title: "IntelliJ IDEA",
     href: "https://www.jetbrains.com/idea/",
+    icon: IntellijIcon,
   },
 ];
