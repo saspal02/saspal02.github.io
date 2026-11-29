@@ -6,7 +6,9 @@ import Pattern from "@/components/ui/pattern.astro";
 import Profile from "@/components/profile.astro";
 import About from "@/components/sections/about.astro";
 import TechStack from "@/components/tech-stack.astro";
-import Experience from "@/components/sections/experience/experience.astro";
+import Timeline from "@/components/sections/timeline/timeline.astro";
+import { EDUCATION } from "@/lib/constants/education";
+import { CERTIFICATIONS } from "@/lib/constants/certifications";
 ---
 
 <Layout title="Saswat Pal">
@@ -23,7 +25,9 @@ import Experience from "@/components/sections/experience/experience.astro";
     <Pattern />
     <TechStack />
     <Pattern />
-    <Experience />
+    <Timeline title="Education" entries={EDUCATION} />
+    <Pattern />
+    <Timeline title="Certifications" entries={CERTIFICATIONS} />
     <Pattern />
   </main>
 

@@ -1,12 +1,11 @@
 ---
 import { Code2, ChevronDown, ChevronUp } from "lucide-react";
-import type { ExperiencePosition } from "@/lib/types";
+import type { TimelinePosition } from "@/lib/types";
 import Badge from "@/components/ui/badge.astro";
 import { markdownToHtml } from "@/lib/markdown";
-import { buttonVariants } from "@/lib/utils";
 
 interface Props {
-  position: ExperiencePosition;
+  position: TimelinePosition;
 }
 
 const { position } = Astro.props;
@@ -78,7 +77,7 @@ const { position } = Astro.props;
   document.addEventListener("astro:page-load", () => {
     const toggleButtons = document.querySelectorAll(".toggle-btn");
 
-    toggleButtons.forEach((button, index) => {
+    toggleButtons.forEach(button => {
       const container = button.closest(".description-container");
       if (!container) return;
 
@@ -86,15 +85,6 @@ const { position } = Astro.props;
       const toggleText = button.querySelector(".toggle-text");
       const iconDown = button.querySelector(".toggle-icon-down");
       const iconUp = button.querySelector(".toggle-icon-up");
-
-      if (index === 0) {
-        if (content) content.classList.add("expanded");
-        if (toggleText) toggleText.textContent = "Show less";
-        if (iconDown) iconDown.classList.add("hidden");
-        if (iconUp) iconUp.classList.remove("hidden");
-
-        iconUp?.classList.add("visible");
-      }
 
       button.addEventListener("click", () => {
         if (content) {

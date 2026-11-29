@@ -1,11 +1,11 @@
-export type ExperiencePosition = {
+export type TimelinePosition = {
     title: string;
     year: string;
     description: string;
     skills: string[];
 };
 
-export type Experience = {
+export type TimelineEntry = {
     company: string;
-    positions: ExperiencePosition[];
+    positions: TimelinePosition[];
 };

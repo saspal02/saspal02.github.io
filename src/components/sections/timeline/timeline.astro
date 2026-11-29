@@ -4,19 +4,22 @@ import BoxHeader from "@/components/box/header.astro";
 import BoxTitle from "@/components/box/title.astro";
 import BoxContent from "@/components/box/content.astro";
 
-import { EXPERIENCES } from "@/lib/constants/experience";
-import ExperienceItem from "./experience-item.astro";
+import type { TimelineEntry } from "@/lib/types";
+import TimelineItem from "./timeline-item.astro";
+
+interface Props {
+  title: string;
+  entries: TimelineEntry[];
+}
+
+const { title, entries } = Astro.props;
 ---
 
 <Box>
   <BoxHeader>
-    <BoxTitle> Experience </BoxTitle>
+    <BoxTitle> {title} </BoxTitle>
   </BoxHeader>
   <BoxContent className="px-0">
-    {
-      EXPERIENCES.map(experience => {
-        return <ExperienceItem experience={experience} />;
-      })
-    }
+    {entries.map(entry => <TimelineItem experience={entry} />)}
   </BoxContent>
 </Box>
