@@ -40,51 +40,47 @@ const { page } = Astro.props;
   description="Exploring frontend, backend, and full-stack development deep dives, series, and hands-on insights."
   title="Software Engineering Notes"
 >
-  {
-    series.length > 0 && (
-      <Fragment>
-        <Pattern />
-        <Box>
-          <BoxHeader>
-            <BoxTitle>Series</BoxTitle>
-          </BoxHeader>
-          <BoxContent>
-            <div class="flex flex-wrap items-center justify-start gap-x-4 gap-y-3">
-              {series.map(seriesItem => (
-                <LinkTag
-                  href={`articles/series/${seriesItem}`}
-                  tag={seriesItem}
-                />
-              ))}
-            </div>
-          </BoxContent>
-        </Box>
-      </Fragment>
-    )
-  }
+  {series.length > 0 && (
+    <Fragment>
+      <Pattern />
+      <Box>
+        <BoxHeader>
+          <BoxTitle>Series</BoxTitle>
+        </BoxHeader>
+        <BoxContent>
+          <div class="flex flex-wrap items-center justify-start gap-x-4 gap-y-3">
+            {series.map(seriesItem => (
+              <LinkTag
+                href={`articles/series/${seriesItem}`}
+                tag={seriesItem}
+              />
+            ))}
+          </div>
+        </BoxContent>
+      </Box>
+    </Fragment>
+  )}
 
-  {
-    categories.length > 0 && (
-      <Fragment>
-        <Pattern />
-        <Box>
-          <BoxHeader>
-            <BoxTitle>Categories</BoxTitle>
-          </BoxHeader>
-          <BoxContent>
-            <div class="flex flex-wrap items-center justify-start gap-x-4 gap-y-3">
-              {categories.map(category => (
-                <LinkTag
-                  href={`articles/categories/${category}`}
-                  tag={category}
-                />
-              ))}
-            </div>
-          </BoxContent>
-        </Box>
-      </Fragment>
-    )
-  }
+  {categories.length > 0 && (
+    <Fragment>
+      <Pattern />
+      <Box>
+        <BoxHeader>
+          <BoxTitle>Categories</BoxTitle>
+        </BoxHeader>
+        <BoxContent>
+          <div class="flex flex-wrap items-center justify-start gap-x-4 gap-y-3">
+            {categories.map(category => (
+              <LinkTag
+                href={`articles/categories/${category}`}
+                tag={category}
+              />
+            ))}
+          </div>
+        </BoxContent>
+      </Box>
+    </Fragment>
+  )}
 
   <Pattern />
 
@@ -92,18 +88,14 @@ const { page } = Astro.props;
     <BoxHeader>
       <BoxTitle>Articles</BoxTitle>
     </BoxHeader>
-    <div
-      class="flex w-full flex-col items-start justify-start divide-y divide-border"
-    >
-      {
-        page.data.length === 0 ? (
-          <p class="w-full p-4 text-sm text-muted-foreground">
-            No articles yet — I'm working on the first ones.
-          </p>
-        ) : (
-          page.data.map(article => <ArticleItem article={article} />)
-        )
-      }
+    <div class="flex w-full flex-col items-start justify-start divide-y divide-border">
+      {page.data.length === 0 ? (
+        <p class="w-full p-4 text-sm text-muted-foreground">
+          No articles yet — I'm working on the first ones.
+        </p>
+      ) : (
+        page.data.map(article => <ArticleItem article={article} />)
+      )}
     </div>
 
     <div class="border-t py-2">

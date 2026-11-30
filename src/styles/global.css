@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@plugin '@tailwindcss/typography';
+@plugin "@tailwindcss/typography";
 @custom-variant dark (&:where(.dark, .dark *));
 
 @import "./mdx.css";
@@ -171,4 +171,3 @@ pre {
 .copy-code svg {
   @apply size-4;
 }
-

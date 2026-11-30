@@ -11,12 +11,7 @@ export const CERTIFICATIONS: TimelineEntry[] = [
 - ♦ Completed an intensive program covering **Spring Boot**, **AI integrations**, **DevOps**, and **system design**.
 - ♦ Applied the concepts through hands-on backend projects.
             `,
-        skills: [
-          "Spring AI",
-          "Microservices",
-          "Kubernetes",
-          "System Design",
-        ],
+        skills: ["Spring AI", "Microservices", "Kubernetes", "System Design"],
       },
     ],
   },

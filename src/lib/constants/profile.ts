@@ -1,7 +1,7 @@
 export const PROFILE_INFO = {
-  role: 'Java Backend Developer',
-  logo: 'Saswat Pal',
-  slogan: 'Building scalable backend systems',
+  role: "Java Backend Developer",
+  logo: "Saswat Pal",
+  slogan: "Building scalable backend systems",
   displayName: "Saswat Pal",
   email: "saswat2001@gmail.com",
   about: `

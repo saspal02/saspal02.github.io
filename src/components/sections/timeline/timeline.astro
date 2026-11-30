@@ -20,6 +20,8 @@ const { title, entries } = Astro.props;
     <BoxTitle> {title} </BoxTitle>
   </BoxHeader>
   <BoxContent className="px-0">
-    {entries.map(entry => <TimelineItem experience={entry} />)}
+    {entries.map(entry => (
+      <TimelineItem experience={entry} />
+    ))}
   </BoxContent>
 </Box>

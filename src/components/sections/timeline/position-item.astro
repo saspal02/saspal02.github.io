@@ -15,21 +15,15 @@ const { position } = Astro.props;
   <div class="block w-full text-left">
     <div class="relative z-1 mb-1 flex items-center space-x-3">
       <Code2 className="size-4 bg-background" />
-      <h3 class="text-base font-black underline-offset-4">
-        {position.title}
-      </h3>
+      <h3 class="text-base font-black underline-offset-4">{position.title}</h3>
     </div>
-    <span
-      class="flex items-center gap-2 pl-7 font-mono text-sm text-foreground"
-    >
+    <span class="flex items-center gap-2 pl-7 font-mono text-sm text-foreground">
       {position.year}
     </span>
   </div>
 
   <div class="description-container my-4 overflow-hidden">
-    <div
-      class="description-content max-h-0 overflow-hidden transition-all duration-300"
-    >
+    <div class="description-content max-h-0 overflow-hidden transition-all duration-300">
       <div
         class=""
         set:html={markdownToHtml(
@@ -38,20 +32,16 @@ const { position } = Astro.props;
         )}
       />
 
-      {
-        Array.isArray(position.skills) && position.skills.length > 0 && (
-          <div class="mt-2 ml-7 flex max-w-full flex-wrap items-center justify-start gap-1.5 py-2">
-            {position.skills.map(skill => {
-              return <Badge>{skill}</Badge>;
-            })}
-          </div>
-        )
-      }
+      {Array.isArray(position.skills) && position.skills.length > 0 && (
+        <div class="mt-2 ml-7 flex max-w-full flex-wrap items-center justify-start gap-1.5 py-2">
+          {position.skills.map(skill => {
+            return <Badge>{skill}</Badge>;
+          })}
+        </div>
+      )}
     </div>
 
-    <button
-      class="toggle-btn mt-2 ml-7 flex cursor-pointer items-center gap-1 rounded-md border px-4 py-2 text-xs font-medium text-primary hover:underline focus:outline-none"
-    >
+    <button class="toggle-btn mt-2 ml-7 flex cursor-pointer items-center gap-1 rounded-md border px-4 py-2 text-xs font-medium text-primary hover:underline focus:outline-none">
       <span class="toggle-text">Show more</span>
       <ChevronDown className="toggle-icon-down size-4" />
       <ChevronUp className="toggle-icon-up hidden size-4" />

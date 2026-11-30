@@ -20,15 +20,11 @@ const { project } = Astro.props;
 
   <div class="group flex w-full cursor-pointer flex-col gap-y-3 border-l p-4">
     <div class="flex w-full items-center justify-between text-left select-none">
-      <h3
-        class="text-lg font-semibold underline-offset-6 group-hover:underline"
-      >
+      <h3 class="text-lg font-semibold underline-offset-6 group-hover:underline">
         {project.data.name}
       </h3>
 
-      <ChevronRightIcon
-        className="size-4 shrink-0 text-muted-foreground transition-transform duration-150 group-hover:translate-x-1"
-      />
+      <ChevronRightIcon className="size-4 shrink-0 text-muted-foreground transition-transform duration-150 group-hover:translate-x-1" />
     </div>
 
     <MarkdownRenderer
@@ -36,14 +32,12 @@ const { project } = Astro.props;
       content={project.data.description}
     />
 
-    {
-      project.data.technologies.length > 0 && (
-        <div class="flex flex-wrap gap-1.5">
-          {project.data.technologies.map(technology => {
-            return <Badge>{technology}</Badge>;
-          })}
-        </div>
-      )
-    }
+    {project.data.technologies.length > 0 && (
+      <div class="flex flex-wrap gap-1.5">
+        {project.data.technologies.map(technology => {
+          return <Badge>{technology}</Badge>;
+        })}
+      </div>
+    )}
   </div>
 </a>

@@ -24,20 +24,24 @@ const sideProjects = projects.filter(project => project.data.type === "side");
       <BoxTitle> Built to Last </BoxTitle>
     </BoxHeader>
 
-    {coreProjects.map(item => <ProjectItem project={item} />)}
+    {coreProjects.map(item => (
+      <ProjectItem project={item} />
+    ))}
   </Box>
 
-  {
-    sideProjects.length > 0 && (
+  {sideProjects.length > 0 && (
+    <>
       <Pattern />
       <Box>
         <BoxHeader>
           <BoxTitle>Side Hustles</BoxTitle>
         </BoxHeader>
-        {sideProjects.map(item => <ProjectItem project={item} />)}
+        {sideProjects.map(item => (
+          <ProjectItem project={item} />
+        ))}
       </Box>
-    )
-  }
- 
+    </>
+  )}
+
   <Pattern />
 </PageLayout>
