@@ -6,6 +6,10 @@
 
 This is a sleek, modern, and highly customizable portfolio template built using **Astro**. Designed with performance, accessibility, and SEO in mind, it offers a clean and minimalistic experience while providing all the essential features needed for a professional online presence.
 
+## Live
+
+The portfolio is deployed at [saspal02.github.io](https://saspal02.github.io).
+
 ## Features
 
 - 🌙 **Light & Dark Mode** – Seamlessly switch between themes.
@@ -34,14 +38,6 @@ Customization is simple and straightforward:
 - Images can be replaced in the `public` folder.
 - OG images for blogs and projects are stored in `public/og/`.
 - Theming follows **shadcn's** color palette and can be easily tweaked.
-
-## Live
-
-The portfolio is deployed at [saspal02.github.io](https://saspal02.github.io).
-
-## Source
-
-The source code for this portfolio lives at [github.com/saspal02/saspal02.github.io](https://github.com/saspal02/saspal02.github.io).
 
 ## Acknowledgments
 
