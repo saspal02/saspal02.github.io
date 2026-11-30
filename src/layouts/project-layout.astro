@@ -1,5 +1,5 @@
 ---
-import { buttonVariants, capitalizeFirstLetter } from "@/lib/utils";
+import { capitalizeFirstLetter } from "@/lib/utils";
 import Layout from "./layout.astro";
 import { ArrowLeft } from "lucide-react";
 import Navbar from "@/components/navbar/index.astro";
@@ -41,53 +41,47 @@ const { title, technologies, description, preview, sourceCode, image } =
           <ArrowLeft />
         </LinkBtn>
         <div>
-          {
-            sourceCode && (
-              <LinkBtn
-                ariaLabel="Source code"
-                target="_blank"
-                className="text-xs"
-                variant="default"
-                href={sourceCode}
-              >
-                Source
-                <Github class="size-3" />
-              </LinkBtn>
-            )
-          }
-          {
-            preview && (
-              <LinkBtn
-                ariaLabel="Deployed App"
-                variant="default"
-                target="_blank"
-                className="text-xs"
-                variant="default"
-                href={preview}
-              >
-                Preview
-                <ExternalLink className="size-3" />
-              </LinkBtn>
-            )
-          }
+          {sourceCode && (
+            <LinkBtn
+              ariaLabel="Source code"
+              target="_blank"
+              className="text-xs"
+              variant="default"
+              href={sourceCode}
+            >
+              Source
+              <Github class="size-3" />
+            </LinkBtn>
+          )}
+          {preview && (
+            <LinkBtn
+              ariaLabel="Deployed App"
+              variant="default"
+              target="_blank"
+              className="text-xs"
+              variant="default"
+              href={preview}
+            >
+              Preview
+              <ExternalLink className="size-3" />
+            </LinkBtn>
+          )}
         </div>
       </div>
     </Pattern>
 
     <Box>
       <BoxHeader>
-        <BoxTitle className="text-2xl !font-black md:text-3xl"
-          >{capitalizeFirstLetter(title)}</BoxTitle
-        >
+        <BoxTitle className="text-2xl !font-black md:text-3xl">
+          {capitalizeFirstLetter(title)}
+        </BoxTitle>
       </BoxHeader>
 
       <BoxContent className="space-y-4">
         <div class="flex flex-wrap gap-1.5">
-          {
-            technologies.map(technology => {
-              return <Badge>{technology}</Badge>;
-            })
-          }
+          {technologies.map(technology => {
+            return <Badge>{technology}</Badge>;
+          })}
         </div>
       </BoxContent>
     </Box>
