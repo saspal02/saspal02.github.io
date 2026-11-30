@@ -1,25 +1,27 @@
 # Project
 
-Astro 5, TypeScript strict, npm.
+Astro 7, TypeScript strict, npm.
 
 ## Commands
 
 ```sh
 npm install
-npm dev          # local dev server
-npm build        # production build
-npm lint --fix  # lint with autofix
-npm typecheck   # tsc --noEmit
+npm run dev          # local dev server
+npm run build        # astro check + production build
+npm run lint:fix     # lint with autofix
+npm run format       # format with Prettier
+npm run typecheck    # tsc --noEmit
+npm run check        # astro check
 ```
 
 ## Conventions
 
 - Static by default. Hydrate islands with `client:*` only when interaction requires it.
-- Content collections live in `src/content/` with zod schemas in `src/content/config.ts`.
+- Content collections live in `src/data/` with schemas in `src/content.config.ts`.
 - Style with Tailwind utilities inline. Extract to a component when used 3+ times.
 - Server-rendered by default. Mark client islands explicitly and minimally.
 - Validate every external input (forms, params, env vars) with zod at the boundary.
-- No new `any` types. Existing ones are tracked in `TODO-types.md`.
+- No new `any` types.
 
 ## Don't
 

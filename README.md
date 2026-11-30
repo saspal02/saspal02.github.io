@@ -3,9 +3,11 @@
 ![Screenshot](./public/screenshot-dark.png)
 
 ## Overview
+
 This is a sleek, modern, and highly customizable portfolio template built using **Astro**. Designed with performance, accessibility, and SEO in mind, it offers a clean and minimalistic experience while providing all the essential features needed for a professional online presence.
 
 ## Features
+
 - 🌙 **Light & Dark Mode** – Seamlessly switch between themes.
 - 📱 **Mobile-Friendly** – Fully responsive design.
 - 📖 **Blog Section** – Supports **MDX** with automatic table of contents (TOC) and pagination.
@@ -15,15 +17,17 @@ This is a sleek, modern, and highly customizable portfolio template built using 
 - 🎨 **Sleek & Modern Design** – Crafted with a focus on simplicity and elegance.
 
 ## Tech Stack
+
 Built using the following technologies:
 
 - **Astro** – Blazing fast static site generation.
 - **TailwindCSS** – Highly customizable utility-first CSS framework.
 - **TypeScript** – Strict type safety for maintainability.
 - **Prettier** – Code formatting for consistency.
-- **Framer Motion** – Smooth animations and transitions.
+- **ESLint** – Linting and code quality checks.
 
 ## How to Use
+
 Customization is simple and straightforward:
 
 - All customizable data (name, links, content, etc.) is stored in `lib/constants/` dir.
@@ -31,10 +35,16 @@ Customization is simple and straightforward:
 - OG images for blogs and projects are stored in `public/og/`.
 - Theming follows **shadcn's** color palette and can be easily tweaked.
 
+## Live
+
+The portfolio is deployed at [saspal02.github.io](https://saspal02.github.io).
+
 ## Source
+
 The source code for this portfolio lives at [github.com/saspal02/saspal02.github.io](https://github.com/saspal02/saspal02.github.io).
 
 ## Acknowledgments
+
 This portfolio is based on the original template by [Louai.b](https://github.com/Louai-Zokerburg/louai).
 
 ---
